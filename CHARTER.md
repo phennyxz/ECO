@@ -39,3 +39,8 @@ O patrimônio intelectual construído pela humanidade não é igualmente acessí
 
 ## Compromisso fundador
 Multiplicar oportunidades sem exigir dependência, subordinação ou reconhecimento. A instituição existe para realizar seu propósito, não para perpetuar seus mecanismos.
+
+
+## Adendos fundacionais
+
+- [Adendo 001 — Universalidade e integridade educacional](01-fundamentos/ADENDO-001.md): proposta complementar autorizada para publicação, pendente de consolidação normativa.
