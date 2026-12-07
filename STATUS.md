@@ -54,3 +54,8 @@ Pendências: revisão integral da Carta; confirmação do padrinho e autorizaç�
 - [Rede de escolas acessíveis](09-iniciativas/rede-escolas.md) — em deliberação
 
 Para deliberar, registrar ID, versão, decisão, justificativa, responsável e data. Estados sugeridos: proposta, em revisão, aprovada, rejeitada, substituída.
+
+
+## Adendos
+
+- [ADENDO-001 — Universalidade e integridade educacional](01-fundamentos/ADENDO-001.md) — publicação autorizada; consolidação normativa e mecanismos operacionais pendentes.
